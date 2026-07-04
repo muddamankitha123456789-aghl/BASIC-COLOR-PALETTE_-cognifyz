@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Color Palette - Mobile App Design</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🎨 Mobile App Color Palette Designer</h1>
+            <p class="subtitle">Learn color application in UI design</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Color Palette Selector -->
+            <section class="palette-section">
+                <h2>Step 1: Select Your Color Palette</h2>
+                <p class="instruction">Choose a cohesive color palette (2-3 colors) for your mobile app</p>
+                
+                <div class="preset-palettes">
+                    <h3>Preset Palettes:</h3>
+                    <div class="palette-grid">
+                        <button class="palette-btn" data-palette="ocean">
+                            <span class="color-preview ocean"></span>
+                            Ocean Breeze
+                        </button>
+                        <button class="palette-btn" data-palette="sunset">
+                            <span class="color-preview sunset"></span>
+                            Sunset Glow
+                        </button>
+                        <button class="palette-btn" data-palette="forest">
+                            <span class="color-preview forest"></span>
+                            Forest Green
+                        </button>
+                        <button class="palette-btn" data-palette="berry">
+                            <span class="color-preview berry"></span>
+                            Berry Blast
+                        </button>
+                        <button class="palette-btn" data-palette="rose">
+                            <span class="color-preview rose"></span>
+                            Rose Garden
+                        </button>
+                        <button class="palette-btn" data-palette="midnight">
+                            <span class="color-preview midnight"></span>
+                            Midnight Dream
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Custom Color Picker -->
+                <div class="custom-palette">
+                    <h3>Create Custom Palette:</h3>
+                    <div class="color-picker-group">
+                        <div class="color-input">
+                            <label for="primary-color">Primary Color:</label>
+                            <input type="color" id="primary-color" value="#3498db">
+                            <span class="color-code" id="primary-code">#3498db</span>
+                        </div>
+                        <div class="color-input">
+                            <label for="secondary-color">Secondary Color:</label>
+                            <input type="color" id="secondary-color" value="#2ecc71">
+                            <span class="color-code" id="secondary-code">#2ecc71</span>
+                        </div>
+                        <div class="color-input">
+                            <label for="accent-color">Accent Color:</label>
+                            <input type="color" id="accent-color" value="#e74c3c">
+                            <span class="color-code" id="accent-code">#e74c3c</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 2: Apply Colors -->
+            <section class="application-section">
+                <h2>Step 2: Apply Colors to UI Elements</h2>
+                <p class="instruction">See how your colors look on different mobile app elements</p>
+                
+                <!-- Mobile Preview -->
+                <div class="mobile-preview-wrapper">
+                    <div class="mobile-preview" id="mobilePreview">
+                        <!-- Top Bar -->
+                        <div class="top-bar">
+                            <span class="status-bar">9:41</span>
+                        </div>
+
+                        <!-- App Header -->
+                        <div class="app-header">
+                            <h3>Welcome to App</h3>
+                            <p>Discover amazing features</p>
+                        </div>
+
+                        <!-- Content Area -->
+                        <div class="content-area">
+                            <!-- Card 1 -->
+                            <div class="card">
+                                <div class="card-header">Feature 1</div>
+                                <p class="card-text">Beautiful UI with color contrast</p>
+                                <button class="btn btn-primary">Learn More</button>
+                            </div>
+
+                            <!-- Card 2 -->
+                            <div class="card">
+                                <div class="card-header">Feature 2</div>
+                                <p class="card-text">Harmonious color combinations</p>
+                                <button class="btn btn-secondary">Explore</button>
+                            </div>
+
+                            <!-- Action Button -->
+                            <button class="btn btn-accent" style="width: 100%; margin-top: 20px;">
+                                ⭐ Call to Action
+                            </button>
+                        </div>
+
+                        <!-- Bottom Navigation -->
+                        <div class="bottom-nav">
+                            <div class="nav-item active">🏠 Home</div>
+                            <div class="nav-item">🔍 Search</div>
+                            <div class="nav-item">❤️ Favorites</div>
+                            <div class="nav-item">👤 Profile</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Color Information -->
+            <section class="info-section">
+                <h2>Color Palette Information</h2>
+                <div class="color-details">
+                    <div class="color-detail">
+                        <div class="color-swatch" id="primarySwatch"></div>
+                        <div class="color-info">
+                            <h4>Primary Color</h4>
+                            <p id="primaryInfo">Used for: Main headers, important buttons, brand identity</p>
+                            <span id="primaryValue"></span>
+                        </div>
+                    </div>
+                    <div class="color-detail">
+                        <div class="color-swatch" id="secondarySwatch"></div>
+                        <div class="color-info">
+                            <h4>Secondary Color</h4>
+                            <p id="secondaryInfo">Used for: Supporting elements, hover states</p>
+                            <span id="secondaryValue"></span>
+                        </div>
+                    </div>
+                    <div class="color-detail">
+                        <div class="color-swatch" id="accentSwatch"></div>
+                        <div class="color-info">
+                            <h4>Accent Color</h4>
+                            <p id="accentInfo">Used for: Alerts, CTAs, emphasis</p>
+                            <span id="accentValue"></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contrast Checker -->
+            <section class="contrast-section">
+                <h2>Contrast Check for Readability</h2>
+                <div class="contrast-examples">
+                    <div class="contrast-item">
+                        <div class="contrast-text primary" id="contrastPrimary">Primary Color Text</div>
+                        <p class="contrast-label">Text on Light Background</p>
+                    </div>
+                    <div class="contrast-item">
+                        <div class="contrast-text secondary" id="contrastSecondary">Secondary Color Text</div>
+                        <p class="contrast-label">Text on Light Background</p>
+                    </div>
+                    <div class="contrast-item">
+                        <div class="contrast-text accent" id="contrastAccent">Accent Color Text</div>
+                        <p class="contrast-label">Text on Light Background</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Color Palette Designer | Learn UI/UX Design with Cognifyz</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
